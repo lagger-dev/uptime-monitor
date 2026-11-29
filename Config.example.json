@@ -1,0 +1,23 @@
+{
+  "telegram": {
+    "token": "ВСТАВЬ_ТОКЕН_ОТ_BOTFATHER",
+    "chat_id": "ВСТАВЬ_СВОЙ_CHAT_ID"
+  },
+  "interval_seconds": 60,
+  "timeout_seconds": 10,
+  "fail_threshold": 2,
+  "remind_every_minutes": 60,
+  "ssl_warn_days": 14,
+  "sites": [
+    {
+      "name": "Мой сайт",
+      "url": "https://example.com"
+    },
+    {
+      "name": "API",
+      "url": "https://example.com/health",
+      "expected_status": 200,
+      "contains": "ok"
+    }
+  ]
+}
